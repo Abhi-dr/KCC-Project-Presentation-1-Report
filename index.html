@@ -816,6 +816,54 @@
         box-shadow: none;
       }
     }
+
+    @media (max-width: 768px) {
+  .cover-inner,
+  .body-content,
+  .footer {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .cover h1 {
+    font-size: 18pt;
+  }
+
+  .section-title {
+    font-size: 14pt;
+  }
+
+  .cover-meta,
+  .info-grid,
+  .criteria-list,
+  .team-meta-row,
+  .team-obs-row,
+  .highlights-grid,
+  .sig-row {
+    grid-template-columns: 1fr !important;
+    display: grid !important;
+    gap: 16px;
+  }
+
+  .team-card-header,
+  .footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .cover-watermark {
+    font-size: 90pt;
+    right: -10px;
+    top: 0;
+  }
+
+  .perf-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
   </style>
 </head>
 
@@ -841,7 +889,7 @@
           </div>
           <div class="cover-meta-item">
             <label>Review Date</label>
-            <span>Saturday, April 12, 2025</span>
+            <span>Saturday, April 12, 2026</span>
           </div>
           <div class="cover-meta-item">
             <label>Reviewed By</label>
@@ -878,7 +926,7 @@
           </div>
           <div class="info-card">
             <label>Date</label>
-            <span>Saturday, April 12, 2025</span>
+            <span>Saturday, April 12, 2026</span>
           </div>
           <div class="info-card">
             <label>Session Window</label>
@@ -1317,7 +1365,7 @@
               </div>
               <div class="sig-item">
                 <div class="sig-line"></div>
-                <span class="sig-name">Date: April 12, 2025</span>
+                <span class="sig-name">Date: April 12, 2026</span>
                 <span class="sig-role">Formal Review Session</span>
               </div>
             </div>
@@ -1330,7 +1378,7 @@
     <div class="footer">
       <div class="footer-left">KCC Institute – AI Major Project Review Report  ·  Prepared by W3grads
       </div>
-      <div class="footer-right">April 2025</div>
+      <div class="footer-right">April 2026</div>
     </div>
   </div>
 </body>
